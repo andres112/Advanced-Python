@@ -3,7 +3,7 @@
 
 **Asignatura:** Python para la Inteligencia Artificial (01MIAR)  
 **Entregable final:** un notebook `.ipynb` reproducible  
-**Estado general:** planificación aprobada; implementación pendiente  
+**Estado general:** sección 1 completada; sección 2 en curso  
 **Inicio del seguimiento:** 13 de diciembre de 2026  
 **Fuente principal:** Federal Roads Office (FEDRO/ASTRA) — [Datos oficiales](https://opendata.swiss/en/dataset/strassenverkehrsunfalle-mit-personenschaden)  
 **Convocatoria 1:** 18 de enero de 2027, 08:00 CET  
@@ -39,7 +39,7 @@
 | P4 | ¿Qué relación existe entre la gravedad, el tipo de vía y los usuarios involucrados? | 3.4 y 4 | Pendiente |
 | P5 | ¿Qué cantones concentran más accidentes y cómo se distribuyen geográficamente? | 3.5 | Pendiente |
 | P6 | ¿Existen asociaciones estadísticas relevantes entre las características del accidente y su gravedad? | 4 | Pendiente |
-| P7 (opcional) | ¿Es posible clasificar la gravedad de un accidente registrado a partir de sus características? | 5 | Pendiente |
+| P7 (opcional) | ¿Es posible clasificar la gravedad de un accidente registrado a partir de sus características? | 5 | No aplica (modelo descartado) |
 
 **Periodo de estudio propuesto:** 2011–2025, pendiente de verificar contra los archivos efectivamente descargados.
 
@@ -47,11 +47,11 @@
 
 | Sección | Estado | Fecha de revisión | Observaciones |
 |---|---|---|---|
-| 1. Dataset y objetivos | Pendiente | — | — |
-| 2. Preparación de los datos | Pendiente | — | — |
+| 1. Dataset y objetivos | Completada | 2026-12-19 | Motivación, selección del dataset, objetivos y siete preguntas de investigación aprobados. |
+| 2. Preparación de los datos | En curso | 2026-12-19 | Inicio de 2.1: obtención y lectura del CSV oficial. |
 | 3. Exploración y visualización | Pendiente | — | — |
 | 4. Análisis de relaciones | Pendiente | — | — |
-| 5. Modelo predictivo (opcional) | Por decidir | — | — |
+| 5. Modelo predictivo (opcional) | Descartado | 2026-12-19 | Fuera del alcance acordado de la asignatura. |
 | 6. Conclusiones | Pendiente | — | — |
 | 7. Referencias | Pendiente | — | — |
 | 8. Declaración de uso de IA | Pendiente | — | — |
@@ -65,13 +65,13 @@
 
 **Finalidad:** contextualizar el problema, justificar la fuente, delimitar el alcance y fijar las preguntas.
 
-- [ ] Redactar una breve introducción a la siniestralidad vial en Suiza.
-- [ ] Identificar al proveedor de datos y registrar el enlace oficial.
-- [ ] Explicar la naturaleza de los registros (accidentes con daños personales; no todos los incidentes).
-- [ ] Definir periodo, cobertura y limitaciones iniciales, sujetos a validación.
-- [ ] Describir el objetivo principal y el secundario opcional.
-- [ ] Incluir explícitamente las preguntas P1–P7 (con P7 marcada como opcional).
-- [ ] Revisar claridad, ortografía y referencias.
+- [x] Redactar una breve introducción a la siniestralidad vial en Suiza.
+- [x] Identificar al proveedor de datos y registrar el enlace oficial.
+- [x] Explicar la naturaleza de los registros (accidentes con daños personales; no todos los incidentes).
+- [x] Definir periodo, cobertura y limitaciones iniciales, sujetos a validación.
+- [x] Describir el objetivo principal y el secundario opcional. *(Completado según el alcance aprobado: objetivo general y cuatro específicos, sin modelo predictivo.)*
+- [x] Incluir explícitamente las preguntas P1–P7 (con P7 marcada como opcional). *(Completado con siete preguntas descriptivas y estadísticas; la antigua P7 predictiva no aplica.)*
+- [x] Revisar claridad, ortografía y referencias.
 
 **Criterio de finalización:** el lector entiende el propósito del trabajo, el origen del dataset y las preguntas que se responderán.
 
@@ -230,9 +230,9 @@ Completar una entrada cuando terminemos una sección o cambiemos significativame
 | Fecha | Sección | Decisión / hallazgo | Próximo paso | Aprobación |
 |---|---|---|---|---|
 | 2026-12-13 | Planificación | Se aprueba la estructura del trabajo y el dataset Swiss Road Safety. | Esperar instrucción para comenzar la sección 1. | Sí |
-| — | — | — | — | — |
+| 2026-12-19 | Sección 1 | Motivación, selección del dataset, objetivos y siete preguntas de investigación aprobados. Se adopta el término severidad; se descarta el modelo predictivo y se aplaza la decisión sobre el dataset complementario de población. | Comenzar sección 2.1. | Sí |
 | — | — | — | — | — |
 
 ---
 
-**Estado actual:** planificación finalizada y aprobada. **No se ha comenzado la implementación ni se han calculado resultados.**
+**Estado actual:** sección 1 completada y aprobada. Sección 2.1 en curso. **Todavía no se han cargado ni analizado los datos.**
